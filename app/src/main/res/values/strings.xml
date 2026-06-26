@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Trainer League</string>
+    <string name="trainer_name_hint">Nombre del entrenador</string>
+    <string name="team_count_default">Equipo: 0/6 Pokémon</string>
+    <string name="team_count">Equipo: %1$d/6 Pokémon</string>
+    <string name="pokemon_catalog_title">Catálogo de Pokémon</string>
+    <string name="register_trainer">Registrar entrenador</string>
+    <string name="add_to_team">Agregar</string>
+    <string name="remove_from_team">Quitar</string>
+    <string name="pokemon_image_description">Imagen del Pokémon</string>
+    <string name="error_name_required">Ingresa el nombre del entrenador</string>
+    <string name="error_team_empty">Selecciona al menos un Pokémon</string>
+    <string name="error_team_full">No puedes tener más de 6 Pokémon en tu equipo</string>
+    <string name="error_loading_pokemon">No se pudo cargar el catálogo de Pokémon</string>
+    <string name="error_registering">No se pudo registrar el entrenador</string>
+    <string name="error_mockapi_not_configured">Configura MOCKAPI_BASE_URL en gradle.properties</string>
+    <string name="success_registered">Entrenador registrado correctamente</string>
+    <string name="loading_pokemon">Cargando catálogo…</string>
+</resources>
